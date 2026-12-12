@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Great Amaizu: portfolio
 
-## Getting Started
-
-First, run the development server:
+Next.js 16 (App Router, Cache Components) · React 19.3 · Tailwind CSS 4 · TypeScript. No animation libraries: motion uses CSS and the View Transitions API, and every page is prerendered as static HTML.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm dev      # http://localhost:3000
+pnpm build    # production build
+pnpm cv       # regenerate the CV (cv/cv.html → public/cv.pdf) from lib/content.ts
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Where things live
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| What | File |
+|---|---|
+| All copy (profile, projects, experience, stack, about) | `lib/content.ts` |
+| Home page | `app/page.tsx` |
+| Case-study pages (`/work/<slug>`) | `app/work/[slug]/page.tsx` |
+| CV generator | `scripts/build-cv.mjs` → `cv/cv.html` + `public/cv.pdf` |
+| Link-preview image | `app/opengraph-image.tsx` |
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+After editing `lib/content.ts`, run `pnpm cv` so the CV stays in sync with the site.
 
-## Learn More
+## Assets still needed
 
-To learn more about Next.js, take a look at the following resources:
+Put screenshots in `public/work/<slug>/` and set each `src` in `lib/content.ts` (for example `src: "/work/pagia/home.png"`). Until then each slot shows a striped **"Screenshot needed"** placeholder.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Tips for sharp screenshots:
+- Add `size: [width, height]` (the image's pixel size) so the frame matches the image exactly. Without it, desktop shots are cropped to 16:10 and phone shots to 9:19.5, and wide images get cut at the sides and blown up (blurry).
+- Got a light and a dark version? Use `src` for light and `srcDark` for dark; the image follows the site theme.
+- Crop off any browser-chrome strip at the top edge, and save PNG or high-quality WebP (not heavily compressed). Next.js resizes them and serves at quality 90.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+**Go-Roadee** (`public/work/go-roadee/`)
+- [ ] Rider app: home / map screen (phone, ~1170×2532)
+- [ ] Driver app: incoming request screen (phone)
+- [ ] Rider app: trip in progress (phone)
+- [ ] Admin dashboard: overview or trips table (desktop, 1440px wide)
+- [ ] App Store / Google Play links (once published)
+- [ ] Set `live: true` on the go-roadee.com link once the landing page is up
 
-## Deploy on Vercel
+**Pagia** (`public/work/pagia/`)
+- [x] pagia.io home / hero (desktop), `home.webp`
+- [x] App: discover screen, `app-discover-light.webp` + `app-discover-dark.webp`
+- [ ] App: book detail (phone)
+- [ ] App: reader (phone)
+- [ ] Optional: demo video or Expo preview link for the app
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Integra Health** (`public/work/integra-health/`)
+- [x] integrahealth.africa homepage (desktop + phone), taken from the live site
+- [ ] Optional: patient portal screens, if you can share them
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+**Cubeberify** (`public/work/cubeberify/`)
+- [x] cubeberify.com home / hero (desktop), `home-light.webp` + `home-dark.webp` (switches with the site theme via `srcDark`)
+- [x] cubeberify.com on a phone, `phone-light.webp` + `phone-dark.webp`
+
+**Profile**
+- [ ] Portrait photo for the About section (4:5, plain background)
+- [ ] Dates for Go-Roadee, HDX, Pagia and the Cubeberify project (they show on the site and the CV)
+- [ ] Confirm email and social links
+- [ ] Set `NEXT_PUBLIC_SITE_URL` on your host when deployed (used for SEO, the sitemap and the CV)
