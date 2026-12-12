@@ -270,6 +270,13 @@ export const experience = [
     note: "Built pagia.io and the Expo app; took over the new UI design for both.",
   },
   {
+    org: "University of Port Harcourt",
+    role: "BSc Mathematics & Computer Science",
+    period: "Nov 2023 — Sep 2027 (expected)",
+    current: false,
+    note: "Undergraduate degree, studying alongside my work.",
+  },
+  {
     org: "AltSchool Africa",
     role: "Software engineering (frontend)",
     period: "2023 — 2024",
@@ -287,5 +294,5 @@ export function periodLabel(e: { period: string; current: boolean }) {
 export const about = [
   "I started building for the web in 2023 and moved quickly from frontend into the whole stack. Today I'm comfortable owning a feature from the MongoDB schema and the NestJS endpoint through to the screen in a React Native app.",
   "I've often been the only person between a design and a shipped product, and sometimes I've been the designer too. So I care about the details people notice: fast loads, smooth interactions and code the next developer can pick up.",
-  "Away from the keyboard I play football, support Manchester United and watch a lot of anime.",
+  "I'm now looking for a remote role where I can own features end to end, work with a strong team and keep growing as an engineer.",
 ];

@@ -51,7 +51,7 @@ Tips for sharp screenshots:
 - [x] cubeberify.com on a phone, `phone-light.webp` + `phone-dark.webp`
 
 **Profile**
-- [ ] Portrait photo for the About section (4:5, plain background)
+- [x] Portrait photo for the About section (public/me.webp, 4:5)
 - [x] Dates for Go-Roadee, Integra Health, Pagia and the Cubeberify project (they show on the site and the CV)
 - [ ] Confirm email and social links
 - [ ] Set `NEXT_PUBLIC_SITE_URL` on your host when deployed (used for SEO, the sitemap and the CV)

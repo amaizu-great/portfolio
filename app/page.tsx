@@ -1,3 +1,4 @@
+import Image from "next/image";
 import ProjectCard from "@/components/ProjectCard";
 import SystemDiagram from "@/components/SystemDiagram";
 import LocalTime from "@/components/LocalTime";
@@ -144,17 +145,15 @@ export default function Home() {
       <section id="about" className="mx-auto max-w-6xl px-5 pb-24 sm:px-8 sm:pb-32">
         <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <div className="reveal">
-            {/* TODO: replace with your photo at public/me.jpg (see list in README) */}
-            <div
-              role="img"
-              aria-label="Placeholder: portrait photo"
-              className="slot flex aspect-[4/5] w-full max-w-sm items-center justify-center rounded-3xl border border-line bg-surface-2"
-            >
-              <div className="text-center">
-                <p className="font-mono text-[10px] tracking-[0.18em] text-accent uppercase">Photo needed</p>
-                <p className="mt-1.5 text-sm font-medium">Your portrait</p>
-                <p className="mt-1 text-xs text-muted">Head &amp; shoulders, plain background, 4:5</p>
-              </div>
+            <div className="relative aspect-[4/5] w-full max-w-sm overflow-hidden rounded-3xl border border-line bg-surface-2">
+              <Image
+                src="/me.webp"
+                alt={`Portrait of ${profile.firstName}`}
+                fill
+                sizes="(max-width: 1024px) 90vw, 384px"
+                quality={90}
+                className="object-cover"
+              />
             </div>
           </div>
           <div className="reveal">

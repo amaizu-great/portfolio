@@ -96,7 +96,7 @@ const html = `<!doctype html>
   <h2>Experience</h2>
   ${work}
 
-  <h2>Training</h2>
+  <h2>Education &amp; training</h2>
   ${training
     .map(
       (t) => `<div class="row"><span><strong>${esc(t.org)}</strong>, ${esc(t.role)}</span><span class="when">${esc(t.period)}</span></div>`,
