@@ -30,18 +30,17 @@ Tips for sharp screenshots:
 - Crop off any browser-chrome strip at the top edge, and save PNG or high-quality WebP (not heavily compressed). Next.js resizes them and serves at quality 90.
 
 **Go-Roadee** (`public/work/go-roadee/`)
-- [ ] Rider app: home / map screen (phone, ~1170×2532)
-- [ ] Driver app: incoming request screen (phone)
-- [ ] Rider app: trip in progress (phone)
-- [ ] Admin dashboard: overview or trips table (desktop, 1440px wide)
+- [x] Driver app: new trip request, pickup, trip in progress (light + dark, from the app's demo data in a browser)
+- [ ] Rider app screens (phone, ~1170×2532). The rider app doesn't run in a browser as-is (expo-sqlite web), so these need a device capture.
+- Admin dashboard is intentionally not shown.
 - [ ] App Store / Google Play links (once published)
 - [ ] Set `live: true` on the go-roadee.com link once the landing page is up
 
 **Pagia** (`public/work/pagia/`)
 - [x] pagia.io home / hero (desktop), `home.webp`
 - [x] App: discover screen, `app-discover-light.webp` + `app-discover-dark.webp`
-- [ ] App: book detail (phone)
-- [ ] App: reader (phone)
+- [x] App: book detail (phone, light + dark)
+- [x] App: reader (phone)
 - [ ] Optional: demo video or Expo preview link for the app
 
 **Integra Health** (`public/work/integra-health/`)

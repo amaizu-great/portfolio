@@ -124,10 +124,11 @@ export const projects: Project[] = [
       },
     ],
     shots: [
-      { label: "Rider app: home / map", hint: "Rider requesting a ride", src: null, kind: "phone" },
-      { label: "Driver app: incoming request", hint: "Driver accepting a trip", src: null, kind: "phone" },
-      { label: "Rider app: trip in progress", hint: "Live trip tracking screen", src: null, kind: "phone" },
-      { label: "Admin dashboard", hint: "Overview / trips table, 1440px wide", src: null, kind: "desktop" },
+      // Driver app screens, captured from the app running in a browser with its built-in demo data.
+      // The map layer was swapped at capture time for a Google-Maps-style one (the app ships an illustrated placeholder map).
+      { label: "Driver app: new trip request", hint: "Incoming request with fare, pickup and drop-off", src: "/work/go-roadee/driver-request-light.webp", srcDark: "/work/go-roadee/driver-request-dark.webp", size: [1179, 2556], bar: { light: "#f3f4f6", dark: "#242f3e" }, kind: "phone" },
+      { label: "Driver app: picking up the rider", hint: "Turn-by-turn to the pickup point", src: "/work/go-roadee/driver-pickup-light.webp", srcDark: "/work/go-roadee/driver-pickup-dark.webp", size: [1179, 2556], bar: { light: "#f3f4f6", dark: "#242f3e" }, kind: "phone" },
+      { label: "Driver app: trip in progress", hint: "Dropping off the rider", src: "/work/go-roadee/driver-ontrip-light.webp", srcDark: "/work/go-roadee/driver-ontrip-dark.webp", size: [1179, 2556], bar: { light: "#f3f4f6", dark: "#242f3e" }, kind: "phone" },
     ],
   },
   {
@@ -167,8 +168,8 @@ export const projects: Project[] = [
     shots: [
       { label: "pagia.io: home", hint: "Hero section, 1440px wide", src: "/work/pagia/home.webp", size: [1918, 821], kind: "desktop" },
       { label: "App: discover", hint: "Home / discovery screen", src: "/work/pagia/app-discover-light.webp", srcDark: "/work/pagia/app-discover-dark.webp", size: [1179, 2406], bar: { light: "#f7f7f7", dark: "#070e0e" }, kind: "phone" },
-      { label: "App: book detail", hint: "Book page", src: null, kind: "phone" },
-      { label: "App: reader", hint: "Reading screen", src: null, kind: "phone" },
+      { label: "App: book detail", hint: "Book page with read, buy and stats", src: "/work/pagia/app-book-light.webp", srcDark: "/work/pagia/app-book-dark.webp", size: [1179, 2406], bar: { light: "#555c62", dark: "#52595f" }, kind: "phone" },
+      { label: "App: reader", hint: "Reader opening a book", src: "/work/pagia/app-reader.webp", size: [1179, 2406], bar: { light: "#f4ecd8" }, kind: "phone" },
     ],
   },
   {
