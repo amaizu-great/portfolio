@@ -45,7 +45,6 @@ Tips for sharp screenshots:
 
 **Integra Health** (`public/work/integra-health/`)
 - [x] integrahealth.africa homepage (desktop + phone), taken from the live site
-- [ ] Optional: patient portal screens, if you can share them
 
 **Cubeberify** (`public/work/cubeberify/`)
 - [x] cubeberify.com home / hero (desktop), `home-light.webp` + `home-dark.webp` (switches with the site theme via `srcDark`)
@@ -53,6 +52,6 @@ Tips for sharp screenshots:
 
 **Profile**
 - [ ] Portrait photo for the About section (4:5, plain background)
-- [ ] Dates for Go-Roadee, HDX, Pagia and the Cubeberify project (they show on the site and the CV)
+- [x] Dates for Go-Roadee, Integra Health, Pagia and the Cubeberify project (they show on the site and the CV)
 - [ ] Confirm email and social links
 - [ ] Set `NEXT_PUBLIC_SITE_URL` on your host when deployed (used for SEO, the sitemap and the CV)

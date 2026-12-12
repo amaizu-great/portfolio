@@ -38,7 +38,7 @@ export const roles = [
   {
     role: "Frontend",
     line: "Fast, accessible interfaces in Next.js and React, from landing pages to installable PWAs.",
-    proof: ["Integra Health portal", "pagia.io", "cubeberify.com", "Go-Roadee admin"],
+    proof: ["Integra Health", "pagia.io", "cubeberify.com", "Go-Roadee admin"],
   },
   {
     role: "Backend",
@@ -92,7 +92,7 @@ export const projects: Project[] = [
     summary:
       "A Nigerian ride-hailing platform: rider app, driver app, admin dashboard and the backend that connects them.",
     role: "Full-stack & mobile developer",
-    period: "Nov 2026 — Dec 2026 · Current",
+    period: "Nov 2026 — Dec 2026",
     platforms: ["iOS", "Android", "Web admin", "API"],
     stack: ["React Native", "Expo", "TypeScript", "NestJS", "Node.js", "MongoDB"],
     status: { label: "Apps launching soon", tone: "soon" },
@@ -126,9 +126,9 @@ export const projects: Project[] = [
     shots: [
       // Driver app screens, captured from the app running in a browser with its built-in demo data.
       // The map layer was swapped at capture time for a Google-Maps-style one (the app ships an illustrated placeholder map).
-      { label: "Driver app: new trip request", hint: "Incoming request with fare, pickup and drop-off", src: "/work/go-roadee/driver-request-light.webp", srcDark: "/work/go-roadee/driver-request-dark.webp", size: [1179, 2556], bar: { light: "#f3f4f6", dark: "#242f3e" }, kind: "phone" },
-      { label: "Driver app: picking up the rider", hint: "Turn-by-turn to the pickup point", src: "/work/go-roadee/driver-pickup-light.webp", srcDark: "/work/go-roadee/driver-pickup-dark.webp", size: [1179, 2556], bar: { light: "#f3f4f6", dark: "#242f3e" }, kind: "phone" },
-      { label: "Driver app: trip in progress", hint: "Dropping off the rider", src: "/work/go-roadee/driver-ontrip-light.webp", srcDark: "/work/go-roadee/driver-ontrip-dark.webp", size: [1179, 2556], bar: { light: "#f3f4f6", dark: "#242f3e" }, kind: "phone" },
+      { label: "Driver app: new trip request", hint: "Incoming request with fare, pickup and drop-off", src: "/work/go-roadee/driver-map-request-light.webp", srcDark: "/work/go-roadee/driver-map-request-dark.webp", size: [1179, 2556], bar: { light: "#f3f4f6", dark: "#242f3e" }, kind: "phone" },
+      { label: "Driver app: picking up the rider", hint: "Turn-by-turn to the pickup point", src: "/work/go-roadee/driver-map-pickup-light.webp", srcDark: "/work/go-roadee/driver-map-pickup-dark.webp", size: [1179, 2556], bar: { light: "#f3f4f6", dark: "#242f3e" }, kind: "phone" },
+      { label: "Driver app: trip in progress", hint: "Dropping off the rider", src: "/work/go-roadee/driver-map-ontrip-light.webp", srcDark: "/work/go-roadee/driver-map-ontrip-dark.webp", size: [1179, 2556], bar: { light: "#f3f4f6", dark: "#242f3e" }, kind: "phone" },
     ],
   },
   {
@@ -136,7 +136,7 @@ export const projects: Project[] = [
     name: "Pagia",
     kicker: "Digital library for African stories",
     summary:
-      "A reading and publishing platform for African literature. I rebuilt the website and designed and built the mobile app.",
+      "A reading and publishing platform for African literature. I built the website and the mobile app, and later took over the UI design for both.",
     role: "Frontend & mobile developer",
     period: "21 Apr 2025 — 21 Jul 2025",
     platforms: ["Web", "iOS", "Android"],
@@ -149,20 +149,20 @@ export const projects: Project[] = [
     accent: "#22C55E",
     overview: [
       "Pagia lets readers discover and read African stories, authors publish and earn from their books, and bookstores open digital storefronts.",
-      "After the team lost its designer I redesigned and rebuilt the website, then designed and built the mobile app myself. The app isn't on the stores yet, so it's shown here as a demo.",
+      "I built the pagia.io website from the start and built the mobile app. Once the first version was out, the team wanted a design upgrade, and I took over the new UI design for the web and the app. The app isn't on the stores yet, so it's shown here as a demo.",
     ],
     built: [
       {
         title: "Website (live)",
-        body: "Redesigned and rebuilt the pagia.io website.",
+        body: "Built the pagia.io website from the ground up.",
       },
       {
         title: "Mobile app (demo)",
-        body: "Designed and built the whole Expo app. Not on the app stores yet.",
+        body: "Built the whole Expo app. Not on the app stores yet.",
       },
       {
         title: "Product design",
-        body: "Took over UI design for the website and the app after the team's designer left.",
+        body: "When the team wanted a design upgrade after the first version, I took over the new UI design for the web and the Android app.",
       },
     ],
     shots: [
@@ -177,29 +177,24 @@ export const projects: Project[] = [
     name: "Integra Health",
     kicker: "Digital health · Nigeria",
     summary:
-      "Digital health company behind HealthDocX. I'm a frontend developer there, working on the HDX patient portal, a Next.js progressive web app.",
+      "Nigerian digital health company. I work there full-time as a frontend developer.",
     role: "Frontend developer",
     period: "Jan 2026 — Present",
-    platforms: ["Web", "Installable PWA"],
-    stack: ["Next.js", "React", "TypeScript", "PWA", "Tailwind CSS"],
+    platforms: ["Web"],
+    stack: ["React", "TypeScript", "Tailwind CSS"],
     status: { label: "Current role", tone: "live" },
     links: [
       { label: "integrahealth.africa", href: "https://www.integrahealth.africa", live: true },
     ],
     accent: "#3B82F6",
     overview: [
-      "Integra Health Services is a Nigerian digital health company. Its products include HealthDocX, digital patient records for clinics and hospitals, and the HDX patient portal.",
-      "I joined as a frontend developer in January 2026 and work on the patient portal.",
-      "The portal is a Next.js PWA, so patients can install it on their phone's home screen like an app without going through an app store.",
+      "Integra Health is a Nigerian digital health company.",
+      "I joined full-time as a frontend developer in January 2026 and work across the company's web products.",
     ],
     built: [
       {
-        title: "Patient-facing UI",
-        body: "Built the patient portal frontend in Next.js and TypeScript.",
-      },
-      {
-        title: "Installable PWA",
-        body: "Shipped as a progressive web app, so patients can install it on their phone like an app.",
+        title: "Frontend",
+        body: "Build and maintain frontend features across Integra Health's web products.",
       },
     ],
     shots: [
@@ -214,6 +209,7 @@ export const projects: Project[] = [
     summary:
       "Marketing site for a service that builds websites and runs Facebook and Instagram ads for small businesses. Built in Next.js for a client.",
     role: "Freelance web developer",
+    period: "Oct 2026",
     platforms: ["Web"],
     stack: ["Next.js", "React", "TypeScript"],
     status: { label: "Live", tone: "live" },
@@ -245,34 +241,33 @@ export const projects: Project[] = [
 ];
 
 export const experience = [
-  // TODO: add a date for the Cubeberify freelance entry
-  {
-    org: "Go-Roadee",
-    role: "Full-stack & mobile developer",
-    period: "Nov 2026 — Dec 2026",
-    current: true,
-    note: "Rider and driver apps in Expo, admin dashboard and NestJS + MongoDB backend.",
-  },
   {
     org: "Integra Health",
     role: "Frontend developer",
     period: "Jan 2026 — Present",
     current: true,
-    note: "Frontend on the HDX patient portal, a Next.js PWA.",
+    note: "Full-time, frontend across the company's web products.",
+  },
+  {
+    org: "Go-Roadee",
+    role: "Full-stack & mobile developer",
+    period: "Nov 2026 — Dec 2026",
+    current: false,
+    note: "Rider and driver apps in Expo, admin dashboard and NestJS + MongoDB backend.",
+  },
+  {
+    org: "Freelance",
+    role: "Web developer",
+    period: "Oct 2026",
+    current: false,
+    note: "Next.js marketing site for Cubeberify (client).",
   },
   {
     org: "Pagia",
     role: "Frontend & mobile developer",
     period: "Apr 2025 — Jul 2025",
     current: false,
-    note: "Rebuilt pagia.io and designed and built the Expo app.",
-  },
-  {
-    org: "Freelance",
-    role: "Web developer",
-    period: "",
-    current: false,
-    note: "Next.js marketing site for Cubeberify (client).",
+    note: "Built pagia.io and the Expo app; took over the new UI design for both.",
   },
   {
     org: "AltSchool Africa",
